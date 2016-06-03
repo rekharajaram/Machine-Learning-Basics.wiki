@@ -3,6 +3,7 @@
 This project is a compilation of the algorithms for some of the Machine Learning models covered in Andrew Ng's Coursera Class on Machine Learning. I have used the datasets from the exercises in the class, and written the code in Python. This is a work in progress and I will continue to update the repository as I go through the exercises. Thanks!
 
 Here's the list so far:
+
 1. **Linear Regression Ex1**: A very simple linear regression model using Gradient Descent. The Cost Function is plotted as a function of number of iterations
 
 2. **Logistic Regression Ex2**: A logistic regression model to plot the boundary between two classes of data (admitted vs not-admitted). A BFGS minimizer is used for the optimization (scipy.optimize.fmin_bfgs). I have calculated an F1 score of the training dataset and plotted the decision boundary to get a sense of how good the fit is.
